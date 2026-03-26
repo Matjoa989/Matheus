@@ -1,0 +1,54 @@
+@import url(style.css);
+
+fieldset{
+    padding: 10px;
+    border-radius: 5px;
+    border: 2px solid #D7181F;
+}
+
+fieldset label{
+    display: block;
+    padding: 10px;
+}
+
+legend{
+    color: #080808;
+    padding: 0 5px;
+}
+
+textarea{
+    background-color: transparent;
+    border-radius: 5px;
+    border: 2px solid #080808;
+    outline: none;
+}
+
+textarea::placeholder{
+    color: #080808;
+    padding-left: 5px;
+    padding-top: 5px;
+}
+
+input::placeholder{
+    color: #080808;
+}
+
+button{
+    background-color: #D7181F;
+    padding: 15px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    text-align: center;
+}
+
+button:hover{
+    font-weight: bold;
+    border: 2px solid #080808;
+}
+
+.concluido{
+    width: 1509px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}

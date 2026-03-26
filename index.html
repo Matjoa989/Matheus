@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade HTML</title>
+    <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="./style/style.css">
+</head>
+<body>
+    <header class="cabecalho">
+        <h1> Quiz sobre o São Paulo FC</h1>
+        <p>Vamos ver o quanto você sabe sobre o maior clube do Brasil!</p>
+        <div class="cabecalho-menu">
+            <img src="img/images (1).jpg" alt="spfc" width="150px" class="cabecalho-menu-img">
+            <nav class="menu">
+                <a href="index.html">Quiz</a>
+                <a href="respostas.html">Respostas</a>
+                <a href="elenco.html">Elenco</a>
+                <a href="trofeus.html">Troféus</a>
+                <a href="contato.html">Contato</a>
+            </nav>
+        </div>
+    </header>
+    <main class="conteiner">
+        <section class="container-secao">
+                <h2 class="subtitulo">
+                    Pergunta 1: Em que data foi fundado o SPFC?
+                </h2>
+                <form>
+                    <input type="date" name="pergunta1" id="p1">
+                </form>
+            </section>
+            <section class="container-secao">
+            <h2 class="subtitulo">
+                Pergunta 2: Qual é o maior atilheiro da história do SPFC?
+            </h2>
+            <form>
+                <input type="radio" name="pergunta2" id="p2a">
+                <label for="p2a">Rogério Ceni</label><br>
+                <input type="radio" name="pergunta2" id="p2b">
+                <label for="p2b">Serginho Chulapa</label><br>
+                <input type="radio" name="pergunta2" id="p2c">
+                <label for="p2c">Luís Fabiano</label><br>
+                <input type="radio" name="pergunta2" id="p2d">
+                <label for="p2d">França</label><br>
+            </form>
+          </section>
+          <section class="container-secao">
+            <h2 class="subtitulo">
+                Pergunta 3: Na sua opinião qual o maior ídolo do SPFC?
+            </h2>
+            <form>
+                <input type="text" name="pergunta3" id="p3" placeholder="Digite sua resposta">
+            </form>
+           </section>
+           <section class="container-secao">
+                <h2 class="subtitulo">
+                    Pergunta 4: Quais desses jogadores foi campeão do mundo pelo SPFC em 1993?
+                </h2>
+                <form>
+                    <input type="checkbox" name="pergunta4" id="p4a" value="Müller">
+                    <label for="p4a">Müller</label>
+                    <input type="checkbox" name="pergunta4" id="p4b" value="Rogério Ceni">
+                    <label for="p4b">Rogério Ceni</label>
+                    <input type="checkbox" name="pergunta4" id="p4c" value="Raí">
+                    <label for="p4c">Raí</label>
+                    <input type="checkbox" name="pergunta4" id="p4d" value="Luís Fabiano">
+                    <label for="p5d">Luís Fabiano</label>
+                </form>
+             </section>
+             <section class="container-secao">
+                <h2 class="subtitulo">
+                    Pergunta 5: Qual o nome do jogador da imagem e qual feito ele tem pelo SPFC?
+                </h2>
+                <figure>
+                   <img src="img/mineiro.webp" alt="jogador do SPFC" class="figure-img"> 
+                   <figcaption>Figura 1: foto de um jogador do SPFC</figcaption>
+                </figure>
+                <form>
+                    <input type="text" name="pergunta5" id="p5" placeholder="Digite sua resposta">
+                </form>
+               </section>
+               <section class="container-secao">
+                <h2 class="subtitulo">
+                    Pergunta 6: Selecione o jogador com mais títulos conquistados pelo SPFC:
+                </h2>
+                <form>
+                    <select name="pergunta6" id="p6" class="menu-suspenso">
+                        <option value="" disabled>Selecione</option>
+                        <option value="Ronaldão">Ronaldão</option>
+                        <option value="Zetti">Zetti</option>
+                        <option value="Rogério Ceni">Rogério Ceni</option>
+                    </select>
+                </form>
+              </section>
+    </main>
+    <footer class="rodape">
+        <p>
+            &copy Quiz do SPFC. Todos os direitos reservados.
+        </p>
+        <p>
+            Para saber mais sobre o maior clube do Brasil <a href="https://www.saopaulofc.net/" class="footer-link" target="_blank">clique aqui</a>
+        </p>
+
+    </footer>
+</body>
+</html>

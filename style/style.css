@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400..700;1,400..700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #FFFFFF;
+    color: #080808;
+    font-family: "Cabin", sans-serif;
+    font-weight: 400;
+}
+
+.cabecalho{
+    background-color: #D7181F;
+    text-align: center;
+    padding: 20px 0 0;
+}
+
+.cabecalho-menu{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 10px;
+    background-color: #080808;
+    padding: 5px;
+}
+
+.cabecalho-menu-img{
+    width: 200px;
+    height: auto;
+}
+
+.menu{
+    margin: auto;
+}
+
+.menu a{
+    padding: 20px;
+    text-decoration: none;
+    color: #FFFFFF;
+    font-weight: bold;
+}
+
+.menu a:hover{
+    color: #D7181F;
+    border-radius: 80px;
+    transition: 350ms ease;
+}
+
+.conteiner{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+}
+
+.container-secao{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.subtitulo{
+    color: #080808;
+    font-size: 20px;
+}
+
+input[type="radio"], input[type="checkbox"]{
+    accent-color: #080808;
+}
+
+input[type="text"], input[type="text"], input[type="date"], input[ type="email"] {
+    width: 100%;
+    padding: 8px;
+    border: solid 2px #080808;
+    border-radius: 5px;
+    outline: none;
+    background-color: transparent;
+}
+
+input::placeholder{
+    color: #080808;
+}
+
+.menu-suspenso{
+    cursor: pointer;
+    width: 30%;
+    height: 30px;
+    background-color: #D7181F;
+    color: #080808;
+    border-radius: 5px;
+    outline: none;
+    border: none;
+}
+
+.figure-img{
+    width: 400px;
+    border-radius: 15px;
+}
+
+.rodape{
+    background-color: #080808;
+    color: #f4f0ea;
+    text-align: center;
+    padding: 20px;
+}
+
+.footer-link{
+    color: #D7181F;
+    text-decoration: none;
+}
+
+.footer-link:hover{
+    text-decoration: underline;
+}
